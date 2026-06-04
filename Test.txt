@@ -1,1 +1,2 @@
-Esimene versioon
+Esimene versioon.
+Lisame teise rea.
